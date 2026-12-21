@@ -162,6 +162,8 @@ audio, logging, and executor injection.
   legacy experiments under `tests/`.
 - [FastAPI server](docs/fastapi-server.md): browser server configuration,
   protocol, metrics, and deployment notes.
+- [Dictation](dictation/README.md): type by voice in any Linux desktop app, with
+  a keyboard shortcut and tray icon.
 - [Troubleshooting](docs/troubleshooting.md): common install, audio, CUDA,
   model, dependency, and runtime errors.
 - [Engine licenses](docs/licenses.md): license notes for optional engine

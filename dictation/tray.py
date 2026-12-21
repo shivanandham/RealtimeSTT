@@ -18,8 +18,8 @@ from gi.repository import GLib, Gtk
 
 import dictate
 
-TOOLS = Path(__file__).resolve().parent
-COMMAND = [str(TOOLS.parent / ".venv/bin/python"), str(TOOLS / "dictate.py")]
+HERE = Path(__file__).resolve().parent
+COMMAND = [str(HERE.parent / ".venv/bin/python"), str(HERE / "dictate.py")]
 IDLE_ICON, ACTIVE_ICON = b"audio-input-microphone-symbolic", b"media-record-symbolic"
 
 

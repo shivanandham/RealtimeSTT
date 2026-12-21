@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[2]
 class NextPhraseTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        spec = importlib.util.spec_from_file_location("dictate", ROOT / "tools" / "dictate.py")
+        spec = importlib.util.spec_from_file_location("dictate", ROOT / "dictation" / "dictate.py")
         cls.dictate = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(cls.dictate)
         with wave.open(str(ROOT / "tests/unit/audio/asr-reference.wav")) as wav:

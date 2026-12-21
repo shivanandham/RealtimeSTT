@@ -22,6 +22,7 @@ mono int16 PCM.
 | `RealtimeSTT_server/stt_server.py` | `stt-server`: control WebSocket (default 8011) and data WebSocket (default 8012). |
 | `RealtimeSTT_server/model_benchmarks.json` | Measured latency and WER per engine/model, served by `get_info`. |
 | `example_fastapi_server/` | Multi-session FastAPI server (one recorder per session, shared models). |
+| `dictation/` | Linux desktop dictation app: shortcut command, tray icon and playground. Setup is in its `README.md`. |
 | `tests/unit/` | Fast unit tests, no models or audio hardware needed. |
 | `tests/asr_engine_benchmark.py` | Engine latency/WER benchmark that produces the benchmarks JSON. |
 | `docs/` | `module-map.md` (ownership and side effects), `api-compatibility.md`, `transcription-engines.md`, `engines/*.md`, `installation.md`, `testing.md`. |
